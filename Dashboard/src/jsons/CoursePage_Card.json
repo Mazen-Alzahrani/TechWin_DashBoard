@@ -1,0 +1,92 @@
+[
+  {
+    "id": "1",
+    "person_img": "/assets/team-01.png",
+    "bg_img": "/assets/course-01.jpg",
+    "header": "Mastering Web Design",
+    "des": "Master The Art Of Web Designing And Mocking, Prototypeing And Creating Web Design Architecture",
+    "Subscribers": "950",
+    "price": "165"
+  },
+  {
+    "id": "2",
+    "person_img": "/assets/team-02.png",
+    "bg_img": "/assets/course-02.jpg",
+    "header": "Data Structure And Algorithms",
+    "des": "Master The Art Of Data Strcuture And Famous Algorithms Like Sorting, Dividing And Conquering",
+    "Subscribers": "1150",
+    "price": "210"
+  },
+  {
+    "id": "3",
+    "person_img": "/assets/team-01.png",
+    "bg_img": "/assets/course-03.jpg",
+    "header": "Mastering Web Design",
+    "des": "Mastering Responsive Web Design And Media Queries And Know Everything About Breakpoints",
+    "Subscribers": "650",
+    "price": "90"
+  },
+  {
+    "id": "4",
+    "person_img": "/assets/team-03.png",
+    "bg_img": "/assets/course-04.jpg",
+    "header": "Mastering Python",
+    "des": "Mastering Python To Prepare For Data Science And Automating Things in Your Life",
+    "Subscribers": "950",
+    "price": "250"
+  },
+  {
+    "id": "5",
+    "person_img": "/assets/team-03.png",
+    "bg_img": "/assets/course-05.jpg",
+    "header": "PHP Examples",
+    "des": "PHP Tutorials And Examples And Practice On Web Application And Connecting With Databases",
+    "Subscribers": "850",
+    "price": "150"
+  },
+  {
+    "id": "6",
+    "person_img": "/assets/team-01.png",
+    "bg_img": "/assets/course-01.jpg",
+    "header": "Mastering Web Design",
+    "des": "Master The Art Of Web Designing And Mocking, Prototypeing And Creating Web Design Architecture",
+    "Subscribers": "950",
+    "price": "165"
+  },
+  {
+    "id": "7",
+    "person_img": "/assets/team-02.png",
+    "bg_img": "/assets/course-02.jpg",
+    "header": "Data Structure And Algorithms",
+    "des": "Master The Art Of Data Strcuture And Famous Algorithms Like Sorting, Dividing And Conquering",
+    "Subscribers": "1150",
+    "price": "210"
+  },
+  {
+    "id": "8",
+    "person_img": "/assets/team-01.png",
+    "bg_img": "/assets/course-03.jpg",
+    "header": "Mastering Web Design",
+    "des": "Mastering Responsive Web Design And Media Queries And Know Everything About Breakpoints",
+    "Subscribers": "650",
+    "price": "90"
+  },
+  {
+    "id": "9",
+    "person_img": "/assets/team-01.png",
+    "bg_img": "/assets/course-01.jpg",
+    "header": "Mastering Python",
+    "des": "Mastering Python To Prepare For Data Science And Automating Things in Your Life",
+    "Subscribers": "950",
+    "price": "250"
+  },
+  {
+    "id": "10",
+    "person_img": "/assets/team-01.png",
+    "bg_img": "/assets/course-01.jpg",
+    "header": "PHP Examples",
+    "des": "PHP Tutorials And Examples And Practice On Web Application And Connecting With Databases",
+    "Subscribers": "850",
+    "price": "150"
+  }
+]
